@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+    
+}
+.image
+{   
+    height: 200px;
+    width: 200px;
+    border-radius: 50% ;
+    background-color: #4070f4;
+    margin:10px;
+}
+
+.profile-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50% ;
+    outline:3.5px solid #4070f4;
+    border:2.5px solid #fff;
+    z-index: 1;
+
+}
+
+.profile-card{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 370px;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    position: relative;
+    z-index: -1;
+
+}
+
+.profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 36%;
+  width: 100%;
+  border-radius: 24px 24px 0 0;
+  background-color: #4070f4;
+  position: absolute;
+  z-index: -1;
+  
+}
+
+.profile-card .text-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-data .name{
+    font-weight: 700;
+    text-transform:capitalize;
+    font-size:1.5rem ;
+    letter-spacing: .1rem;
+ 
+}
+
+.job{
+    margin-bottom: 0.5rem;
+}
+
+.media-buttons{
+    display: flex;
+    justify-content:space-evenly;
+    margin-bottom: 1rem;
+    gap: 1rem;
+}
+
+.link {
+    display: flex;
+    color: #fff;
+    padding: .5rem;
+    border-radius: 50%;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin-bottom: 1rem;
+     gap: 2rem;
+
+}
+
+.button {
+    padding: 8px 18px;
+    border-radius: 25px;
+    border: none;
+    background-color: #4070f4;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+   
+}
+ .button:hover {
+  background-color: #0e4bf1;
+}
+
+.analytics{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.data{
+    color: #333;
+    padding: 0 20px;
+    border-right: 2px solid #e7e7e7;
+}
+
+.data i {
+  font-size: 18px;
+  margin-right: 6px;
+
+}
+.data:last-child {
+  border-right: none;
+}
+
+
+
+
